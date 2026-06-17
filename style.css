@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Hanken Grostesk", sans-serif;
+
+}
+
+.container {
+    background-color: black;
+    height: 100vh;
+    display: flex;
+
+}
+
+.login-section  {
+    background-color:#111827;
+    color: antiquewhite;
+    height: 100%;
+    width: 40%;
+    border-right:1px solid  rgb(54, 54, 54);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.image-section {
+    height: 100vh;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+form {
+    margin-top: 20px;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    background-color: #1b1b20;
+    border: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+
+}
+
+form label {
+    margin: 10px 0px;    
+}
+
+
+.image-text {
+    position: fixed;
+    bottom: 20px;
+    right: 16px;
+    color: rgba(248, 236, 236, 0.6);
+}
+    
+.image-text h1 {
+    font-size: 18px;
+}
+
+.login-section span {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+}
+ .stay-sign{
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+ }
+
+span a {
+    text-decoration: none;
+    color: #5EEAD4;
+}
+
+#check {
+    width: 30px;
+}
+
+#sign-btn {
+    background-color:#5EEAD4;
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+@media(max-width : 768px) {
+    .login-section {
+        width: 100%;
+    }
+
+    .image-section {
+        display: none;
+    }
+} 
+    
+.page-title {
+    color: #5EEAD4;
+    font-size: xx-large;
+    padding-bottom: 40px;    
+    
+
+}
+
